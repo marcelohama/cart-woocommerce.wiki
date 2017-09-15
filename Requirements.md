@@ -1,5 +1,5 @@
 ### Platform Version
-* <a href="https://wordpress.org/download/">WordPress</a> 1.6.x - 1.9.x
+* <a href="https://wordpress.org/download/">WordPress</a> 3.1.x - 4.7.x
 * <a href="https://wordpress.org/plugins/woocommerce/">WooCommerce</a> 2.6.x - 3.1.x
 
 ### Environment
@@ -29,4 +29,4 @@
 * memory_limit maior que 256MB (512MB é o recomendado)
 
 ### SSL
-* Para o Checkout Transparente e Boletos, o SSL é obrigatório.
+* For Custom Checkout and Tickets, it is a requirement that you have an SSL certificate.

@@ -29,4 +29,4 @@
 * memory_limit maior que 256MB (512MB é o recomendado)
 
 ### SSL
-* For Custom Checkout and Tickets, it is a requirement that you have an SSL certificate.
+* For Custom Checkout and Tickets, it is a requirement that you have a SSL certificate.

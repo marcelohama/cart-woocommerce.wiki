@@ -22,4 +22,4 @@ Subscriptions is the only gateway that you must configure IPN to properly receiv
 
 3. Insert the URL in the field and click in *save* button. You'll get a message notifying you if Mercado Pago properly accessed your server and received a valid response. If everthing is OK you should get a confirmation message.
 
-> HINT: When configuring or testing your IPN/Webhook and server communications be sure that your server can access Mercado Pago server. Also, make sure that your firewall settings and/or any plugin blocks this connection.
+> HINT: When configuring or testing your IPN/Webhooks and server communications be sure that your server can access Mercado Pago server. Also, make sure that your firewall settings and/or any other WordPress plugin blocks this connection.

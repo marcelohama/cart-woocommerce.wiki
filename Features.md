@@ -20,5 +20,5 @@ The module of Mercado Pago for WooCommerce is integrated with the following feat
     * Installments calculator
     * Currency conversion
     * Instant payment notification and webhooks
-    * Discounts by payment method or Mercado Pago coupom
+    * Discounts by payment method or Mercado Pago coupon
     * Log and debug tools
